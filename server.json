@@ -2,8 +2,8 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "ai.tryklint/klint",
   "title": "Klint",
-  "description": "Spot trends, find influencers and hooks, break down posts on TikTok, Instagram, YouTube, X and more.",
-  "version": "1.0.3",
+  "description": "Social media context and intelligence for your agent. Spot trends, find influencers, hooks and ads.",
+  "version": "1.0.4",
   "websiteUrl": "https://tryklint.ai/docs/agent-setup/any-mcp-client",
   "repository": {
     "url": "https://github.com/Klint-AI/klint-mcp",
