@@ -1,0 +1,34 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "ai.tryklint/klint",
+  "title": "Klint",
+  "description": "Spot trends, find influencers and hooks, break down posts on TikTok, Instagram, YouTube, X and more.",
+  "version": "1.0.3",
+  "websiteUrl": "https://tryklint.ai/docs/agent-setup/any-mcp-client",
+  "repository": {
+    "url": "https://github.com/Klint-AI/klint-mcp",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://tryklint.ai/favicon.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": [
+        "any"
+      ]
+    },
+    {
+      "src": "https://tryklint.ai/icon-512.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.tryklint.ai/mcp"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+name: Bug report
+description: A Klint tool failed, returned something wrong, or wouldn't connect.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: Thanks for the report. Leave out personal details, and don't paste tokens or session links.
+  - type: dropdown
+    id: client
+    attributes:
+      label: Client
+      description: Where were you using Klint?
+      options: [Claude, Claude Code, ChatGPT, Codex, Cursor, VS Code, Gemini CLI, Windsurf, Zed, Other]
+    validations:
+      required: true
+  - type: input
+    id: tool
+    attributes:
+      label: Tool
+      description: The tool involved, if you know it.
+      placeholder: klint_get_transcript
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened
+      description: What you asked, what you expected, and what you got. Include the error text if there was one.
+    validations:
+      required: true
+  - type: input
+    id: agent-id
+    attributes:
+      label: Agent ID
+      description: For research runs, the agent_id from klint_start_agent helps us find the run.

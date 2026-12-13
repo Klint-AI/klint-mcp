@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Setup guides for every client
+    url: https://tryklint.ai/docs/agent-setup
+    about: Step-by-step setup for Claude, ChatGPT, Cursor, VS Code, Codex and 30+ other clients.
+  - name: Account, billing or credits
+    url: mailto:hello@tryklint.ai
+    about: Questions about your Klint account go to our team by email.
+  - name: Security report
+    url: https://github.com/Klint-AI/klint-mcp/blob/main/SECURITY.md
+    about: Please report vulnerabilities privately, not as an issue.

@@ -1,0 +1,17 @@
+name: Feature request
+description: A platform, tool or capability you want Klint to have.
+labels: [enhancement]
+body:
+  - type: textarea
+    id: need
+    attributes:
+      label: What do you want to do?
+      description: The question you'd ask Klint, or the data your agent needs.
+      placeholder: Find creators on Pinterest who post home decor tutorials.
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why it matters
+      description: What you'd do with the answer.
