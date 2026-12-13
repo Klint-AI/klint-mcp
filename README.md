@@ -76,8 +76,9 @@ codex mcp add klint --url https://mcp.tryklint.ai/mcp
 **Or let your agent set it up.** Paste this into Claude Code, Codex, Cursor or any coding agent:
 
 ```text
-Add the Klint MCP server at https://mcp.tryklint.ai/mcp (streamable HTTP, OAuth) to this agent,
-following https://tryklint.ai/docs/agent-setup, then start the sign-in flow so I can authenticate.
+Add the Klint MCP server at https://mcp.tryklint.ai/mcp (streamable HTTP, OAuth)
+to this agent, following https://tryklint.ai/docs/agent-setup,
+then start the sign-in flow so I can authenticate.
 ```
 
 Then try:
@@ -308,7 +309,7 @@ Use Klint to find which posts about AI video editors took off on X this week, an
 ```
 
 ```text
-Find influencers promoting @higgsfield.ai on Instagram, TikTok, YouTube and X, 10K–500K followers.
+Find 10K–500K influencers promoting @higgsfield.ai on Instagram, TikTok, YouTube and X.
 ```
 
 ```text
