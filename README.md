@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://tryklint.ai/?utm_source=github&utm_medium=readme&utm_campaign=klint-mcp">
-    <img src="assets/banner.png" alt="Klint: the social context and intelligence platform for AI agents" width="100%">
+    <img src="assets/banner.png" alt="Klint: social context and intelligence for AI agents" width="100%">
   </a>
 </p>
 
