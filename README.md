@@ -216,14 +216,14 @@ More on the [use cases page](https://tryklint.ai/docs/use-cases?utm_source=githu
 
 | | <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Klint-AI/klint-mcp/readme-v3/assets/platforms/tiktok-dark.svg"><img src="https://raw.githubusercontent.com/Klint-AI/klint-mcp/readme-v3/assets/platforms/tiktok-light.svg" width="16" height="16" alt=""></picture><br>TikTok | <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Klint-AI/klint-mcp/readme-v3/assets/platforms/instagram-dark.svg"><img src="https://raw.githubusercontent.com/Klint-AI/klint-mcp/readme-v3/assets/platforms/instagram-light.svg" width="16" height="16" alt=""></picture><br>Instagram | <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Klint-AI/klint-mcp/readme-v3/assets/platforms/youtube-dark.svg"><img src="https://raw.githubusercontent.com/Klint-AI/klint-mcp/readme-v3/assets/platforms/youtube-light.svg" width="16" height="16" alt=""></picture><br>YouTube | <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Klint-AI/klint-mcp/readme-v3/assets/platforms/x-dark.svg"><img src="https://raw.githubusercontent.com/Klint-AI/klint-mcp/readme-v3/assets/platforms/x-light.svg" width="16" height="16" alt=""></picture><br>X | <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Klint-AI/klint-mcp/readme-v3/assets/platforms/reddit-dark.svg"><img src="https://raw.githubusercontent.com/Klint-AI/klint-mcp/readme-v3/assets/platforms/reddit-light.svg" width="16" height="16" alt=""></picture><br>Reddit | <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Klint-AI/klint-mcp/readme-v3/assets/platforms/linkedin-dark.svg"><img src="https://raw.githubusercontent.com/Klint-AI/klint-mcp/readme-v3/assets/platforms/linkedin-light.svg" width="16" height="16" alt=""></picture><br>LinkedIn |
 |---|:---:|:---:|:---:|:---:|:---:|:---:|
-| **Read any post** | ● | ● | ● | ● | ● | ● |
-| **Transcripts** | ● | ● | ● | ● | <sub>—</sub> | ● |
-| **Comments** | <sub>—</sub> | ● | <sub>—</sub> | ● | ● | ● |
-| **Profiles and recent posts** | ● | ● | ● | ● | <sub>—</sub> | ● |
-| **Search posts** | ● | ●¹ | ● | ● | ● | ●² |
-| **Search accounts** | ● | ● | ● | ● | <sub>—</sub> | ●² |
-| **Communities** | <sub>—</sub> | <sub>—</sub> | <sub>—</sub> | <sub>—</sub> | ● | <sub>—</sub> |
-| **Research agent** | ● | ● | ● | ● | ● | ● |
+| **Read any post** | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
+| **Transcripts** | ✓ | ✓ | ✓ | ✓ | – | ✓ |
+| **Comments** | – | ✓ | – | ✓ | ✓ | ✓ |
+| **Profiles and recent posts** | ✓ | ✓ | ✓ | ✓ | – | ✓ |
+| **Search posts** | ✓ | ✓¹ | ✓ | ✓ | ✓ | ✓² |
+| **Search accounts** | ✓ | ✓ | ✓ | ✓ | – | ✓² |
+| **Communities** | – | – | – | – | ✓ | – |
+| **Research agent** | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 <sub>¹ Popular Reels by topic. ² Through <code>klint_social_web_search</code>. The research agent also reads the Meta and TikTok ad libraries.</sub>
 
@@ -320,14 +320,12 @@ Your agent reaches that index two ways:
 
 ## Server details
 
-| | |
-|---|---|
-| **Endpoint** | `https://mcp.tryklint.ai/mcp` |
-| **Transport** | Streamable HTTP |
-| **Sign-in** | OAuth 2.1 with PKCE. Clients register through Dynamic Client Registration or a Client ID Metadata Document. |
-| **Access** | Read-only. Every data tool is marked `readOnlyHint: true`, and nothing is marked destructive. Klint can't post, message, follow or change anything on a social platform. |
-| **Registry** | `ai.tryklint/klint` &nbsp; <a href="https://registry.modelcontextprotocol.io/v0.1/servers/ai.tryklint%2Fklint/versions/latest"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fregistry.modelcontextprotocol.io%2Fv0.1%2Fservers%2Fai.tryklint%252Fklint%2Fversions%2Flatest&query=%24.server.version&label=MCP%20Registry&color=262626&labelColor=555555&style=flat" alt="MCP Registry version"></a> |
-| **Policies** | [Privacy](https://tryklint.ai/legal/privacy) · [Terms](https://tryklint.ai/legal/terms) · [Security](https://github.com/Klint-AI/klint-mcp/blob/main/SECURITY.md) |
+- **Endpoint:** `https://mcp.tryklint.ai/mcp`
+- **Transport:** streamable HTTP
+- **Sign-in:** OAuth 2.1 with PKCE. Clients register through Dynamic Client Registration or a Client ID Metadata Document.
+- **Access:** read-only. Every data tool is marked `readOnlyHint: true`, and nothing is marked destructive. Klint can't post, message, follow or change anything on a social platform.
+- **Registry:** `ai.tryklint/klint` &nbsp;<a href="https://registry.modelcontextprotocol.io/v0.1/servers/ai.tryklint%2Fklint/versions/latest"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fregistry.modelcontextprotocol.io%2Fv0.1%2Fservers%2Fai.tryklint%252Fklint%2Fversions%2Flatest&query=%24.server.version&label=MCP%20Registry&color=262626&labelColor=555555&style=flat" alt="MCP Registry version"></a>
+- **Policies:** [privacy](https://tryklint.ai/legal/privacy), [terms](https://tryklint.ai/legal/terms) and [security](https://github.com/Klint-AI/klint-mcp/blob/main/SECURITY.md)
 
 ## Pricing
 
