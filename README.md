@@ -3,19 +3,21 @@
 <p align="center">
   <a href="https://tryklint.ai/?utm_source=github&utm_medium=readme&utm_campaign=klint-mcp">
     <picture>
-      <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Klint-AI/klint-mcp/main/assets/banner-mobile.png">
-      <img src="https://raw.githubusercontent.com/Klint-AI/klint-mcp/main/assets/banner.png" alt="Klint: social context and intelligence for AI agents" width="100%">
+      <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Klint-AI/klint-mcp/readme-v3/assets/hero-mobile-dark.png">
+      <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Klint-AI/klint-mcp/readme-v3/assets/hero-mobile.png">
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Klint-AI/klint-mcp/readme-v3/assets/hero-dark.png">
+      <img src="https://raw.githubusercontent.com/Klint-AI/klint-mcp/readme-v3/assets/hero.png" alt="Klint: social context and intelligence for AI agents" width="100%">
     </picture>
-  </a>
+    </a>
 </p>
 
 <h3 align="center">Give your agent eyes on social data:<br>what's trending, who's driving it, and why it's landing.</h3>
 
 <p align="center">
-  <a href="https://tryklint.ai/docs/agent-setup/claude?utm_source=github&utm_medium=readme&utm_campaign=klint-mcp"><img src="https://raw.githubusercontent.com/Klint-AI/klint-mcp/main/assets/button-claude.png" alt="Add to Claude" height="40"></a>
-  <a href="https://tryklint.ai/docs/agent-setup/chatgpt?utm_source=github&utm_medium=readme&utm_campaign=klint-mcp"><img src="https://raw.githubusercontent.com/Klint-AI/klint-mcp/main/assets/button-chatgpt.png" alt="Add to ChatGPT" height="40"></a>
-  <a href="https://cursor.com/install-mcp?name=klint&config=eyJ1cmwiOiJodHRwczovL21jcC50cnlrbGludC5haS9tY3AifQ%3D%3D"><img src="https://raw.githubusercontent.com/Klint-AI/klint-mcp/main/assets/button-cursor.png" alt="Install in Cursor" height="40"></a>
-  <a href="https://vscode.dev/redirect/mcp/install?name=klint&config=%7B%22type%22%3A%22http%22%2C%22url%22%3A%22https%3A%2F%2Fmcp.tryklint.ai%2Fmcp%22%7D"><img src="https://raw.githubusercontent.com/Klint-AI/klint-mcp/main/assets/button-vscode.png" alt="Install in VS Code" height="40"></a>
+  <a href="https://tryklint.ai/docs/agent-setup/claude?utm_source=github&utm_medium=readme&utm_campaign=klint-mcp"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Klint-AI/klint-mcp/readme-v3/assets/btn-claude-dark.png"><img src="https://raw.githubusercontent.com/Klint-AI/klint-mcp/readme-v3/assets/btn-claude.png" alt="Add to Claude" height="40"></picture></a>
+  <a href="https://tryklint.ai/docs/agent-setup/chatgpt?utm_source=github&utm_medium=readme&utm_campaign=klint-mcp"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Klint-AI/klint-mcp/readme-v3/assets/btn-chatgpt-dark.png"><img src="https://raw.githubusercontent.com/Klint-AI/klint-mcp/readme-v3/assets/btn-chatgpt.png" alt="Add to ChatGPT" height="40"></picture></a>
+  <a href="https://cursor.com/install-mcp?name=klint&config=eyJ1cmwiOiJodHRwczovL21jcC50cnlrbGludC5haS9tY3AifQ%3D%3D"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Klint-AI/klint-mcp/readme-v3/assets/btn-cursor-dark.png"><img src="https://raw.githubusercontent.com/Klint-AI/klint-mcp/readme-v3/assets/btn-cursor.png" alt="Install in Cursor" height="40"></picture></a>
+  <a href="https://vscode.dev/redirect/mcp/install?name=klint&config=%7B%22type%22%3A%22http%22%2C%22url%22%3A%22https%3A%2F%2Fmcp.tryklint.ai%2Fmcp%22%7D"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Klint-AI/klint-mcp/readme-v3/assets/btn-vscode-dark.png"><img src="https://raw.githubusercontent.com/Klint-AI/klint-mcp/readme-v3/assets/btn-vscode.png" alt="Install in VS Code" height="40"></picture></a>
 </p>
 
 <p align="center">
@@ -23,26 +25,16 @@
 </p>
 
 <p align="center">
-  <a href="https://tryklint.ai/?utm_source=github&utm_medium=readme&utm_campaign=klint-mcp"><img src="https://raw.githubusercontent.com/Klint-AI/klint-mcp/main/assets/icons/globe.svg" width="14" height="14" alt=""> <b>Website</b></a> &nbsp;·&nbsp;
-  <a href="https://tryklint.ai/docs?utm_source=github&utm_medium=readme&utm_campaign=klint-mcp"><img src="https://raw.githubusercontent.com/Klint-AI/klint-mcp/main/assets/icons/book-open.svg" width="14" height="14" alt=""> <b>Docs</b></a> &nbsp;·&nbsp;
-  <a href="https://tryklint.ai/docs/agent-setup?utm_source=github&utm_medium=readme&utm_campaign=klint-mcp"><img src="https://raw.githubusercontent.com/Klint-AI/klint-mcp/main/assets/icons/plug.svg" width="14" height="14" alt=""> <b>Agent setup</b></a> &nbsp;·&nbsp;
-  <a href="https://github.com/Klint-AI/klint-mcp/blob/main/docs/tools.md"><img src="https://raw.githubusercontent.com/Klint-AI/klint-mcp/main/assets/icons/wrench.svg" width="14" height="14" alt=""> <b>Tools</b></a> &nbsp;·&nbsp;
-  <a href="https://tryklint.ai/pricing?utm_source=github&utm_medium=readme&utm_campaign=klint-mcp"><img src="https://raw.githubusercontent.com/Klint-AI/klint-mcp/main/assets/icons/tag.svg" width="14" height="14" alt=""> <b>Pricing</b></a>
+  <a href="https://tryklint.ai/?utm_source=github&utm_medium=readme&utm_campaign=klint-mcp"><b>Website</b></a> &nbsp;·&nbsp;
+  <a href="https://tryklint.ai/docs?utm_source=github&utm_medium=readme&utm_campaign=klint-mcp"><b>Docs</b></a> &nbsp;·&nbsp;
+  <a href="https://tryklint.ai/docs/agent-setup?utm_source=github&utm_medium=readme&utm_campaign=klint-mcp"><b>Agent setup</b></a> &nbsp;·&nbsp;
+  <a href="https://github.com/Klint-AI/klint-mcp/blob/main/docs/tools.md"><b>Tools</b></a> &nbsp;·&nbsp;
+  <a href="https://tryklint.ai/pricing?utm_source=github&utm_medium=readme&utm_campaign=klint-mcp"><b>Pricing</b></a>
 </p>
 
-<p align="center">
-  <a href="https://registry.modelcontextprotocol.io/v0.1/servers/ai.tryklint%2Fklint/versions/latest"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fregistry.modelcontextprotocol.io%2Fv0.1%2Fservers%2Fai.tryklint%252Fklint%2Fversions%2Flatest&query=%24.server.version&label=MCP%20Registry&logo=modelcontextprotocol&logoColor=white&color=FA5D19&labelColor=262626&style=flat-square" alt="MCP Registry version"></a>
-  <img src="https://img.shields.io/badge/transport-streamable_HTTP-FA5D19?style=flat-square&labelColor=262626" alt="Streamable HTTP">
-  <img src="https://img.shields.io/badge/auth-OAuth_2.1-FA5D19?style=flat-square&labelColor=262626" alt="OAuth 2.1">
-  <a href="https://github.com/Klint-AI/klint-mcp/blob/main/docs/tools.md"><img src="https://img.shields.io/badge/tools-22-FA5D19?style=flat-square&labelColor=262626" alt="22 tools"></a>
-  <a href="https://github.com/Klint-AI/klint-mcp/blob/main/LICENSE"><img src="https://img.shields.io/badge/license-MIT-FA5D19?style=flat-square&labelColor=262626" alt="MIT license"></a>
-</p>
+<br>
 
-<p align="center"><img src="https://raw.githubusercontent.com/Klint-AI/klint-mcp/main/assets/wave-divider.svg" alt="" width="100%"></p>
-
-**Klint is the social context and intelligence platform for AI agents.** It spots trends, finds influencers, surfaces winning hooks and ads, and breaks down any post on TikTok, Instagram, YouTube, X, Reddit and LinkedIn.
-
-Klint watches every video and reads every post, so your agent gets what was said, shown and written, not just captions and view counts. It's a hosted server: nothing to install or run, and no API key to manage. Connect once, sign in, and ask in plain words.
+**Klint is the social context and intelligence platform for AI agents.** Your agent asks in plain words. Klint searches, watches and reads posts on TikTok, Instagram, YouTube, X, Reddit and LinkedIn, plus the Meta and TikTok ad libraries, and answers with the posts and accounts behind every claim.
 
 <details>
 <summary><b>Reading this as an agent?</b></summary>
@@ -68,12 +60,12 @@ Then run `/mcp`, pick **klint** and choose **Authenticate**.
 codex mcp add klint --url https://mcp.tryklint.ai/mcp
 ```
 
-**Claude and ChatGPT**
+**Claude and ChatGPT apps**
 
-- **Claude:** <kbd>Customize</kbd> → <kbd>Connectors</kbd> → <kbd>+ Add</kbd> → <kbd>Add custom connector</kbd>. Paste the server URL and sign in. [Full guide](https://tryklint.ai/docs/agent-setup/claude?utm_source=github&utm_medium=readme&utm_campaign=klint-mcp)
-- **ChatGPT:** on the web, <kbd>Plugins</kbd> → <kbd>+</kbd> → <kbd>Add custom MCP server</kbd>. Paste the server URL, choose OAuth and sign in. [Full guide](https://tryklint.ai/docs/agent-setup/chatgpt?utm_source=github&utm_medium=readme&utm_campaign=klint-mcp)
+- **Claude:** <kbd>Customize</kbd> → <kbd>Connectors</kbd> → <kbd>+ Add</kbd> → <kbd>Add custom connector</kbd>. Paste the server URL and sign in. [Guide](https://tryklint.ai/docs/agent-setup/claude?utm_source=github&utm_medium=readme&utm_campaign=klint-mcp)
+- **ChatGPT:** on the web, <kbd>Plugins</kbd> → <kbd>+</kbd> → <kbd>Add custom MCP server</kbd>. Paste the server URL, choose OAuth and sign in. [Guide](https://tryklint.ai/docs/agent-setup/chatgpt?utm_source=github&utm_medium=readme&utm_campaign=klint-mcp)
 
-**Or let your agent set it up.** Paste this into Claude Code, Codex, Cursor or any coding agent:
+**Or have your agent set it up.** Paste this into Claude Code, Codex, Cursor or any coding agent:
 
 ```text
 Add the Klint MCP server at https://mcp.tryklint.ai/mcp (streamable HTTP, OAuth)
@@ -81,17 +73,8 @@ to this agent, following https://tryklint.ai/docs/agent-setup,
 then start the sign-in flow so I can authenticate.
 ```
 
-Then try:
-
-```text
-Ask Klint who is shaping the AI agent debate on TikTok right now.
-```
-
-> [!TIP]
-> The first answer can take a few minutes. Klint reads real posts, not cached summaries.
-
 <details>
-<summary><b>Every other client</b> — setup for 30+ more</summary>
+<summary><b>Every other client</b> &nbsp;<sub>Copilot, Gemini CLI, Grok, OpenCode, Zed and 25 more</sub></summary>
 <br>
 
 | Client | Setup |
@@ -119,121 +102,154 @@ Ask Klint who is shaping the AI agent debate on TikTok right now.
 
 </details>
 
+> [!TIP]
+> Research questions take 3 to 10 minutes. Klint reads and watches the real posts instead of summarizing cached captions.
+
+## What you can ask
+
+Prompts that work as written. Swap in your own niche, brand or handle.
+
+### Find creators
+
+**Find influencers**
+
+```text
+We're launching an AI video editor. Find Instagram and TikTok creators under 200K followers
+who've posted at least 3 AI filmmaking tutorials since April.
+```
+
+**See who a brand is paying**
+
+```text
+Who is Gymshark working with right now? List each creator, their followers,
+and whether the post is a paid partnership or a discount code.
+```
+
+**Find lookalikes**
+
+```text
+Find 10 creators like @barbellsunday: same niche, similar audience size, posting every week.
+```
+
 <p align="center">
-  <a href="https://tryklint.ai/docs/agent-setup?utm_source=github&utm_medium=readme&utm_campaign=klint-mcp">
+  <a href="https://tryklint.ai/docs/use-cases?utm_source=github&utm_medium=readme&utm_campaign=klint-mcp">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Klint-AI/klint-mcp/main/assets/clients-dark.png">
-      <img src="https://raw.githubusercontent.com/Klint-AI/klint-mcp/main/assets/clients.png" alt="Works in Claude, ChatGPT, Cursor, VS Code, Codex, GitHub Copilot, Gemini CLI and Zed" width="720">
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Klint-AI/klint-mcp/readme-v3/assets/run-gymshark-dark.png">
+      <img src="https://raw.githubusercontent.com/Klint-AI/klint-mcp/readme-v3/assets/run-gymshark.png" alt="A real Klint run: 273 posts and 138 creators analyzed in 2 minutes 8 seconds, listing creators with paid partnerships or Gymshark discount codes" width="100%">
     </picture>
-  </a>
+    </a>
 </p>
 
-## What Klint does
+### Spot what is working
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://tryklint.ai/docs/use-cases?utm_source=github&utm_medium=readme&utm_campaign=klint-mcp"><img src="https://raw.githubusercontent.com/Klint-AI/klint-mcp/main/assets/icons/trending-up.svg" width="22" height="22" alt=""></a><br>
-      <b>Spot trends</b><br>
-      <sub><i>What's taking off in skincare on TikTok this week?</i></sub>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://tryklint.ai/docs/use-cases?utm_source=github&utm_medium=readme&utm_campaign=klint-mcp"><img src="https://raw.githubusercontent.com/Klint-AI/klint-mcp/main/assets/icons/users.svg" width="22" height="22" alt=""></a><br>
-      <b>Find influencers and creators</b><br>
-      <sub><i>Find Instagram creators under 200K who've posted at least 3 AI filmmaking tutorials since April.</i></sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://tryklint.ai/docs/use-cases?utm_source=github&utm_medium=readme&utm_campaign=klint-mcp"><img src="https://raw.githubusercontent.com/Klint-AI/klint-mcp/main/assets/icons/chart-no-axes-column-increasing.svg" width="22" height="22" alt=""></a><br>
-      <b>Analyze posts</b><br>
-      <sub><i>Which home workout Shorts on YouTube did 2x their creator's usual views this month?</i></sub>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://tryklint.ai/docs/use-cases?utm_source=github&utm_medium=readme&utm_campaign=klint-mcp"><img src="https://raw.githubusercontent.com/Klint-AI/klint-mcp/main/assets/icons/hook.svg" width="22" height="22" alt=""></a><br>
-      <b>Find hooks</b><br>
-      <sub><i>What hooks are AI tool demos using on TikTok this week that beat the creator's usual views?</i></sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://tryklint.ai/docs/use-cases?utm_source=github&utm_medium=readme&utm_campaign=klint-mcp"><img src="https://raw.githubusercontent.com/Klint-AI/klint-mcp/main/assets/icons/scan-text.svg" width="22" height="22" alt=""></a><br>
-      <b>Break down content</b><br>
-      <sub><i>Break down this Reel: hook, format, CTA, transcript and on-screen text.</i></sub>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://tryklint.ai/docs/use-cases?utm_source=github&utm_medium=readme&utm_campaign=klint-mcp"><img src="https://raw.githubusercontent.com/Klint-AI/klint-mcp/main/assets/icons/megaphone.svg" width="22" height="22" alt=""></a><br>
-      <b>Track ads</b><br>
-      <sub><i>Find the Meta ads Gymshark has run the longest, and the hooks they open with.</i></sub>
-    </td>
-  </tr>
-</table>
+**Catch a trend early**
+
+```text
+What's taking off in skincare on TikTok this week, and which posts started it?
+```
+
+**Find the hooks**
+
+```text
+What hooks are AI tool demos opening with on TikTok this week?
+Show the five that beat their creator's usual views by the most.
+```
+
+**Find breakout posts**
+
+```text
+Which home workout posts on TikTok and Instagram did 2x their creator's usual views this month?
+```
+
+<p align="center">
+  <a href="https://tryklint.ai/docs/use-cases?utm_source=github&utm_medium=readme&utm_campaign=klint-mcp">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Klint-AI/klint-mcp/readme-v3/assets/run-workouts-dark.png">
+      <img src="https://raw.githubusercontent.com/Klint-AI/klint-mcp/readme-v3/assets/run-workouts.png" alt="A real Klint run: 857 posts and 209 creators read in 4 minutes 41 seconds to find home workout posts that doubled their usual views" width="100%">
+    </picture>
+    </a>
+</p>
+
+### Break down content
+
+**Take one post apart**
+
+```text
+Break down this Reel: hook, format, CTA, transcript, on-screen text,
+and what the top comments are saying. https://www.instagram.com/reel/...
+```
+
+**Study a competitor**
+
+```text
+What has @notion posted on TikTok and Instagram in the last 30 days?
+Group it by format and hook, and tell me which posts did best.
+```
+
+### Read the ads
+
+**See what a brand keeps paying for**
+
+```text
+Which Meta and TikTok ads has Oura run the longest, and what do the first three seconds say?
+```
+
+### Hear your market
+
+**Listen to Reddit**
+
+```text
+What are people on r/SaaS saying about AI SDRs this month?
+Group the complaints and quote the sharpest ones.
+```
+
+**Follow a LinkedIn debate**
+
+```text
+Find LinkedIn posts from founders about AI agents this month,
+and summarize what the most-discussed ones argue.
+```
+
+More on the [use cases page](https://tryklint.ai/docs/use-cases?utm_source=github&utm_medium=readme&utm_campaign=klint-mcp).
 
 ## Platform coverage
 
-<p align="center">
-  <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Klint-AI/klint-mcp/main/assets/platforms-dark.png">
-      <img src="https://raw.githubusercontent.com/Klint-AI/klint-mcp/main/assets/platforms.png" alt="Live public data from TikTok, Instagram, YouTube, X, Reddit, LinkedIn, and the Meta and TikTok ad libraries" width="720">
-    </picture>
-</p>
-
-| | TikTok | Instagram | YouTube | X | Reddit | LinkedIn |
+| | <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Klint-AI/klint-mcp/readme-v3/assets/platforms/tiktok-dark.svg"><img src="https://raw.githubusercontent.com/Klint-AI/klint-mcp/readme-v3/assets/platforms/tiktok-light.svg" width="16" height="16" alt=""></picture><br>TikTok | <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Klint-AI/klint-mcp/readme-v3/assets/platforms/instagram-dark.svg"><img src="https://raw.githubusercontent.com/Klint-AI/klint-mcp/readme-v3/assets/platforms/instagram-light.svg" width="16" height="16" alt=""></picture><br>Instagram | <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Klint-AI/klint-mcp/readme-v3/assets/platforms/youtube-dark.svg"><img src="https://raw.githubusercontent.com/Klint-AI/klint-mcp/readme-v3/assets/platforms/youtube-light.svg" width="16" height="16" alt=""></picture><br>YouTube | <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Klint-AI/klint-mcp/readme-v3/assets/platforms/x-dark.svg"><img src="https://raw.githubusercontent.com/Klint-AI/klint-mcp/readme-v3/assets/platforms/x-light.svg" width="16" height="16" alt=""></picture><br>X | <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Klint-AI/klint-mcp/readme-v3/assets/platforms/reddit-dark.svg"><img src="https://raw.githubusercontent.com/Klint-AI/klint-mcp/readme-v3/assets/platforms/reddit-light.svg" width="16" height="16" alt=""></picture><br>Reddit | <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Klint-AI/klint-mcp/readme-v3/assets/platforms/linkedin-dark.svg"><img src="https://raw.githubusercontent.com/Klint-AI/klint-mcp/readme-v3/assets/platforms/linkedin-light.svg" width="16" height="16" alt=""></picture><br>LinkedIn |
 |---|:---:|:---:|:---:|:---:|:---:|:---:|
-| **Read any post** | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
-| **Transcripts** | ✓ | ✓ | ✓ | ✓ | — | ✓ |
-| **Comments** | — | ✓ | — | ✓ | ✓ | ✓ |
-| **Profiles and recent posts** | ✓ | ✓ | ✓ | ✓ | — | ✓ |
-| **Search posts** | ✓ | ✓¹ | ✓ | ✓ | ✓ | ✓² |
-| **Search accounts** | ✓ | ✓ | ✓ | ✓ | — | ✓² |
-| **Communities** | — | — | — | — | ✓ | — |
-| **Research agent** | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
+| **Read any post** | ● | ● | ● | ● | ● | ● |
+| **Transcripts** | ● | ● | ● | ● | <sub>—</sub> | ● |
+| **Comments** | <sub>—</sub> | ● | <sub>—</sub> | ● | ● | ● |
+| **Profiles and recent posts** | ● | ● | ● | ● | <sub>—</sub> | ● |
+| **Search posts** | ● | ●¹ | ● | ● | ● | ●² |
+| **Search accounts** | ● | ● | ● | ● | <sub>—</sub> | ●² |
+| **Communities** | <sub>—</sub> | <sub>—</sub> | <sub>—</sub> | <sub>—</sub> | ● | <sub>—</sub> |
+| **Research agent** | ● | ● | ● | ● | ● | ● |
 
-<sub>¹ Popular Reels by topic, plus social web search. ² Through <code>klint_social_web_search</code>. The research agent also reads the Meta and TikTok ad libraries.</sub>
-
-## See it in action
-
-<p align="center">
-  <a href="https://tryklint.ai/docs/use-cases?utm_source=github&utm_medium=readme&utm_campaign=klint-mcp">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Klint-AI/klint-mcp/main/assets/card-research-dark.png">
-      <img src="https://raw.githubusercontent.com/Klint-AI/klint-mcp/main/assets/card-research.png" alt="Klint analyzing 857 posts and 209 creators to find home workout posts that doubled their usual views" width="100%">
-    </picture>
-  </a>
-</p>
-
-<p align="center">
-  <a href="https://tryklint.ai/docs/use-cases?utm_source=github&utm_medium=readme&utm_campaign=klint-mcp">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Klint-AI/klint-mcp/main/assets/card-brand-deals-dark.png">
-      <img src="https://raw.githubusercontent.com/Klint-AI/klint-mcp/main/assets/card-brand-deals.png" alt="Klint listing 15 creators Gymshark is working with, with follower counts and discount codes" width="100%">
-    </picture>
-  </a>
-</p>
+<sub>¹ Popular Reels by topic. ² Through <code>klint_social_web_search</code>. The research agent also reads the Meta and TikTok ad libraries.</sub>
 
 ## How it works
 
 <p align="center">
   <picture>
-      <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Klint-AI/klint-mcp/main/assets/how-it-works-mobile-dark.png">
-      <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Klint-AI/klint-mcp/main/assets/how-it-works-mobile.png">
-      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Klint-AI/klint-mcp/main/assets/how-it-works-dark.png">
-      <img src="https://raw.githubusercontent.com/Klint-AI/klint-mcp/main/assets/how-it-works.png" alt="Your agent connects to Klint over MCP. Klint answers with direct tools in seconds or runs its research agent for 3 to 10 minutes, over live public data from TikTok, Instagram, YouTube, X, Reddit, LinkedIn and Meta and TikTok ads." width="100%">
-    </picture>
+    <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Klint-AI/klint-mcp/readme-v3/assets/pipeline-mobile-dark.png">
+    <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Klint-AI/klint-mcp/readme-v3/assets/pipeline-mobile.png">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Klint-AI/klint-mcp/readme-v3/assets/pipeline-dark.png">
+    <img src="https://raw.githubusercontent.com/Klint-AI/klint-mcp/readme-v3/assets/pipeline.png" alt="Klint's pipeline: capture new posts in real time, analyze every frame and spoken word, enrich each post with its hook, proof and offer, and index every post and account for your agent." width="100%">
+  </picture>
 </p>
 
-Klint captures new posts in real time. It analyzes every frame, every spoken word and every word on screen, pulls out each hook, proof and offer, and indexes every post and account so your agent can use them. Your agent gets two ways in:
+Your agent reaches that index two ways:
 
 | | Direct tools | Research agent |
 |---|---|---|
 | **Speed** | Seconds | 3 to 10 minutes |
-| **Best for** | A known post, profile, transcript or thread, or one targeted search | Open questions: many searches, vetting creators, watching videos |
-| **Returns** | Structured data | A cited answer, with links and stats for every post and account |
+| **Use it for** | A known post, profile, transcript or thread, or one targeted search | Open questions that need many searches, vetted creators and watched videos |
+| **You get** | Structured data | A cited answer, with links and stats for every post and account |
 | **Example** | *Get the transcript of this Reel.* | *Who is Gymshark working with right now?* |
 
 ## Tools
 
-22 tools. Full parameters for each are in the **[tools reference](https://github.com/Klint-AI/klint-mcp/blob/main/docs/tools.md)**.
+22 tools in five groups. Parameters for each are in the **[tools reference](https://github.com/Klint-AI/klint-mcp/blob/main/docs/tools.md)**.
 
 <details>
 <summary><b>Posts, videos and accounts</b> — 5 tools</summary>
@@ -302,66 +318,51 @@ Klint captures new posts in real time. It analyzes every frame, every spoken wor
 
 </details>
 
-## More prompts to try
+## Server details
 
-```text
-Use Klint to find which posts about AI video editors took off on X this week, and why.
-```
-
-```text
-Find 10K–500K influencers promoting @higgsfield.ai on Instagram, TikTok, YouTube and X.
-```
-
-```text
-Do @barbellsunday's sponsored posts beat their usual views?
-```
-
-```text
-What are people on r/SaaS saying about AI SDRs this month?
-```
-
-More on the [use cases page](https://tryklint.ai/docs/use-cases?utm_source=github&utm_medium=readme&utm_campaign=klint-mcp).
-
-## Sign-in and data
-
-> [!NOTE]
-> Klint only reads public social data. Its tools can't post, message, follow or change anything on a social platform.
-
-- **OAuth 2.1 with PKCE.** Your client opens a Klint sign-in page the first time. Clients register automatically through Dynamic Client Registration or a Client ID Metadata Document.
-- **Annotated tools.** Every data tool is marked `readOnlyHint: true`. Nothing is marked destructive. The research agent tools write only to your own Klint account.
-- **Privacy.** See the [privacy policy](https://tryklint.ai/legal/privacy) and [terms](https://tryklint.ai/legal/terms). To report a vulnerability, see [SECURITY.md](https://github.com/Klint-AI/klint-mcp/blob/main/SECURITY.md).
+| | |
+|---|---|
+| **Endpoint** | `https://mcp.tryklint.ai/mcp` |
+| **Transport** | Streamable HTTP |
+| **Sign-in** | OAuth 2.1 with PKCE. Clients register through Dynamic Client Registration or a Client ID Metadata Document. |
+| **Access** | Read-only. Every data tool is marked `readOnlyHint: true`, and nothing is marked destructive. Klint can't post, message, follow or change anything on a social platform. |
+| **Registry** | `ai.tryklint/klint` &nbsp; <a href="https://registry.modelcontextprotocol.io/v0.1/servers/ai.tryklint%2Fklint/versions/latest"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fregistry.modelcontextprotocol.io%2Fv0.1%2Fservers%2Fai.tryklint%252Fklint%2Fversions%2Flatest&query=%24.server.version&label=MCP%20Registry&color=262626&labelColor=555555&style=flat" alt="MCP Registry version"></a> |
+| **Policies** | [Privacy](https://tryklint.ai/legal/privacy) · [Terms](https://tryklint.ai/legal/terms) · [Security](https://github.com/Klint-AI/klint-mcp/blob/main/SECURITY.md) |
 
 ## Pricing
 
-Start free with **3,000 credits, no card needed**. Paid plans start at $39 a month.
+Start with **3,000 free credits**, no card needed. Paid plans start at $39 a month.
 
-<a href="https://tryklint.ai/pricing?utm_source=github&utm_medium=readme&utm_campaign=klint-mcp"><img src="https://raw.githubusercontent.com/Klint-AI/klint-mcp/main/assets/button-start-free.png" alt="Start free" height="40"></a>
+<a href="https://tryklint.ai/pricing?utm_source=github&utm_medium=readme&utm_campaign=klint-mcp"><img src="https://raw.githubusercontent.com/Klint-AI/klint-mcp/readme-v3/assets/btn-start-free.png" alt="Start free" height="40"></a>
 
 ## Support
 
 - **Bugs and feature requests:** [open an issue](https://github.com/Klint-AI/klint-mcp/issues/new/choose).
-- **Account, billing and everything else:** hello@tryklint.ai.
+- **Account and billing:** hello@tryklint.ai.
 - **Updates:** the [changelog](https://tryklint.ai/docs/changelog?utm_source=github&utm_medium=readme&utm_campaign=klint-mcp) and [@klint_ai](https://x.com/klint_ai) on X.
 
 ## License
 
 The documentation and metadata in this repository are [MIT licensed](https://github.com/Klint-AI/klint-mcp/blob/main/LICENSE). The Klint service is covered by its [terms](https://tryklint.ai/legal/terms).
 
-<p align="center"><img src="https://raw.githubusercontent.com/Klint-AI/klint-mcp/main/assets/wave-divider.svg" alt="" width="100%"></p>
+<br>
 
 <p align="center">
   <a href="https://tryklint.ai/?utm_source=github&utm_medium=readme&utm_campaign=klint-mcp">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Klint-AI/klint-mcp/main/assets/klint-logo-white.svg">
-      <img src="https://raw.githubusercontent.com/Klint-AI/klint-mcp/main/assets/klint-logo.svg" alt="Klint" width="96">
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Klint-AI/klint-mcp/readme-v3/assets/klint-logo-white.svg">
+      <img src="https://raw.githubusercontent.com/Klint-AI/klint-mcp/readme-v3/assets/klint-logo.svg" alt="Klint" width="88">
     </picture>
   </a>
-  <br><br>
-  <a href="https://x.com/klint_ai"><img src="https://raw.githubusercontent.com/Klint-AI/klint-mcp/main/assets/icons/x.svg" width="16" height="16" alt=""></a>&nbsp;&nbsp;&nbsp;
-  <a href="https://www.linkedin.com/company/klint-ai/"><img src="https://raw.githubusercontent.com/Klint-AI/klint-mcp/main/assets/icons/linkedin.svg" width="16" height="16" alt=""></a>&nbsp;&nbsp;&nbsp;
-  <a href="mailto:hello@tryklint.ai"><img src="https://raw.githubusercontent.com/Klint-AI/klint-mcp/main/assets/icons/mail.svg" width="16" height="16" alt=""></a>
-  <br>
-  <sub><a href="https://tryklint.ai/docs?utm_source=github&utm_medium=readme&utm_campaign=klint-mcp">Docs</a> &nbsp;·&nbsp; <a href="https://tryklint.ai/docs/changelog?utm_source=github&utm_medium=readme&utm_campaign=klint-mcp">Changelog</a> &nbsp;·&nbsp; <a href="#readme-top">Back to top ↑</a></sub>
-  <br>
-  <sub>Built in Austin, Texas.</sub>
+</p>
+
+<p align="center">
+  <a href="https://tryklint.ai/?utm_source=github&utm_medium=readme&utm_campaign=klint-mcp"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Klint-AI/klint-mcp/readme-v3/assets/social/web-dark.svg"><img src="https://raw.githubusercontent.com/Klint-AI/klint-mcp/readme-v3/assets/social/web-light.svg" width="36" height="36" alt="Website"></picture></a>&nbsp;
+  <a href="https://x.com/klint_ai"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Klint-AI/klint-mcp/readme-v3/assets/social/x-dark.svg"><img src="https://raw.githubusercontent.com/Klint-AI/klint-mcp/readme-v3/assets/social/x-light.svg" width="36" height="36" alt="Klint on X"></picture></a>&nbsp;
+  <a href="https://www.linkedin.com/company/klint-ai/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Klint-AI/klint-mcp/readme-v3/assets/social/linkedin-dark.svg"><img src="https://raw.githubusercontent.com/Klint-AI/klint-mcp/readme-v3/assets/social/linkedin-light.svg" width="36" height="36" alt="Klint on LinkedIn"></picture></a>&nbsp;
+  <a href="mailto:hello@tryklint.ai"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Klint-AI/klint-mcp/readme-v3/assets/social/mail-dark.svg"><img src="https://raw.githubusercontent.com/Klint-AI/klint-mcp/readme-v3/assets/social/mail-light.svg" width="36" height="36" alt="Email Klint"></picture></a>
+</p>
+
+<p align="center">
+  <sub>Built in Austin, Texas &nbsp;·&nbsp; <a href="#readme-top">Back to top</a></sub>
 </p>
