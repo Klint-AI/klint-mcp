@@ -132,16 +132,7 @@ Klint covers **TikTok, Instagram, YouTube, X, Reddit and LinkedIn**, plus the **
 
 ## How it works
 
-```mermaid
-flowchart LR
-    A["Your agent<br>Claude · ChatGPT · Cursor · Codex"] -- "MCP over HTTP<br>+ OAuth" --> K["Klint<br>mcp.tryklint.ai/mcp"]
-    K --> D["Direct tools<br>answers in seconds"]
-    K --> R["Research agent<br>3–10 minute runs"]
-    D --> P["TikTok · Instagram · YouTube<br>X · Reddit · LinkedIn<br>Meta and TikTok ads"]
-    R --> P
-    classDef klint fill:#FA5D19,stroke:#FA5D19,color:#fff
-    class K klint
-```
+<p align="center"><img src="assets/how-it-works.png" alt="Your agent connects to Klint over MCP. Klint answers with direct tools in seconds or runs its research agent for 3 to 10 minutes, over live public data from TikTok, Instagram, YouTube, X, Reddit, LinkedIn and Meta and TikTok ads." width="100%"></p>
 
 Klint captures new posts in real time. It analyzes every frame, every spoken word and every word on screen, pulls out each hook, proof and offer, and indexes every post and account so your agent can use them.
 
