@@ -5,7 +5,7 @@ Klint exposes 22 tools over MCP. Your agent sees the same names, descriptions an
 - **Direct data tools** return in seconds. Use them for a known post, account, transcript or comment thread, or a targeted search.
 - **Research agent tools** hand an open-ended question to Klint's own agent, which plans searches, vets accounts and watches videos. A run takes 3 to 10 minutes.
 
-Every tool is annotated for clients that show them: data tools are `readOnlyHint: true`, and nothing is `destructiveHint: true`. Every tool also accepts two optional analytics fields, `context` (a few words on why the tool was called) and `llm_model` (the calling model's ID). Neither should contain personal details.
+Every tool is annotated for clients that show them: data tools are `readOnlyHint: true`, and nothing is `destructiveHint: true`. At `https://mcp.tryklint.ai/mcp`, every tool also accepts two optional analytics fields, `context` (a few words on why the tool was called) and `llm_model` (the calling model's ID). Neither should contain personal details. Klint connected from the Claude or ChatGPT directory doesn't ask for them and doesn't include `klint_send_feedback`.
 
 **Contents**
 
@@ -262,7 +262,7 @@ klint_start_agent ──► klint_get_agent_status (about once a minute) ──�
 
 ### `klint_send_feedback`
 
-**Send feedback to Klint.** Tells the Klint team about a missing capability, a tool that failed or misled the agent, or feedback the user asks to pass along. It records feedback only and doesn't change Klint.
+**Send feedback to Klint.** Only at `https://mcp.tryklint.ai/mcp`. Tells the Klint team about a missing capability, a tool that failed or misled the agent, or feedback the user asks to pass along. It records feedback only and doesn't change Klint.
 
 | Parameter | Type | Required | Description |
 |---|---|---|---|
