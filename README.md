@@ -3,10 +3,10 @@
 <p align="center">
   <a href="https://tryklint.ai/?utm_source=github&utm_medium=readme&utm_campaign=klint-mcp">
     <picture>
-      <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Klint-AI/klint-mcp/readme-v3/assets/hero-mobile-dark.png">
-      <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Klint-AI/klint-mcp/readme-v3/assets/hero-mobile.png">
-      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Klint-AI/klint-mcp/readme-v3/assets/hero-dark.png">
-      <img src="https://raw.githubusercontent.com/Klint-AI/klint-mcp/readme-v3/assets/hero.png" alt="Klint: social context and intelligence for AI agents" width="100%">
+      <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Klint-AI/klint-mcp/main/assets/hero-mobile-dark.png">
+      <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Klint-AI/klint-mcp/main/assets/hero-mobile.png">
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Klint-AI/klint-mcp/main/assets/hero-dark.png">
+      <img src="https://raw.githubusercontent.com/Klint-AI/klint-mcp/main/assets/hero.png" alt="Klint: social context and intelligence for AI agents" width="100%">
     </picture>
     </a>
 </p>
@@ -14,10 +14,10 @@
 <h3 align="center">Give your agent eyes on social data:<br>what's trending, who's driving it, and why it's landing.</h3>
 
 <p align="center">
-  <a href="https://tryklint.ai/docs/agent-setup/claude?utm_source=github&utm_medium=readme&utm_campaign=klint-mcp"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Klint-AI/klint-mcp/readme-v3/assets/btn-claude-dark.png"><img src="https://raw.githubusercontent.com/Klint-AI/klint-mcp/readme-v3/assets/btn-claude.png" alt="Add to Claude" height="40"></picture></a>
-  <a href="https://tryklint.ai/docs/agent-setup/chatgpt?utm_source=github&utm_medium=readme&utm_campaign=klint-mcp"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Klint-AI/klint-mcp/readme-v3/assets/btn-chatgpt-dark.png"><img src="https://raw.githubusercontent.com/Klint-AI/klint-mcp/readme-v3/assets/btn-chatgpt.png" alt="Add to ChatGPT" height="40"></picture></a>
-  <a href="https://cursor.com/install-mcp?name=klint&config=eyJ1cmwiOiJodHRwczovL21jcC50cnlrbGludC5haS9tY3AifQ%3D%3D"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Klint-AI/klint-mcp/readme-v3/assets/btn-cursor-dark.png"><img src="https://raw.githubusercontent.com/Klint-AI/klint-mcp/readme-v3/assets/btn-cursor.png" alt="Install in Cursor" height="40"></picture></a>
-  <a href="https://vscode.dev/redirect/mcp/install?name=klint&config=%7B%22type%22%3A%22http%22%2C%22url%22%3A%22https%3A%2F%2Fmcp.tryklint.ai%2Fmcp%22%7D"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Klint-AI/klint-mcp/readme-v3/assets/btn-vscode-dark.png"><img src="https://raw.githubusercontent.com/Klint-AI/klint-mcp/readme-v3/assets/btn-vscode.png" alt="Install in VS Code" height="40"></picture></a>
+  <a href="https://tryklint.ai/docs/agent-setup/claude?utm_source=github&utm_medium=readme&utm_campaign=klint-mcp"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Klint-AI/klint-mcp/main/assets/btn-claude-dark.png"><img src="https://raw.githubusercontent.com/Klint-AI/klint-mcp/main/assets/btn-claude.png" alt="Add to Claude" height="40"></picture></a>
+  <a href="https://tryklint.ai/docs/agent-setup/chatgpt?utm_source=github&utm_medium=readme&utm_campaign=klint-mcp"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Klint-AI/klint-mcp/main/assets/btn-chatgpt-dark.png"><img src="https://raw.githubusercontent.com/Klint-AI/klint-mcp/main/assets/btn-chatgpt.png" alt="Add to ChatGPT" height="40"></picture></a>
+  <a href="https://cursor.com/install-mcp?name=klint&config=eyJ1cmwiOiJodHRwczovL21jcC50cnlrbGludC5haS9tY3AifQ%3D%3D"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Klint-AI/klint-mcp/main/assets/btn-cursor-dark.png"><img src="https://raw.githubusercontent.com/Klint-AI/klint-mcp/main/assets/btn-cursor.png" alt="Install in Cursor" height="40"></picture></a>
+  <a href="https://vscode.dev/redirect/mcp/install?name=klint&config=%7B%22type%22%3A%22http%22%2C%22url%22%3A%22https%3A%2F%2Fmcp.tryklint.ai%2Fmcp%22%7D"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Klint-AI/klint-mcp/main/assets/btn-vscode-dark.png"><img src="https://raw.githubusercontent.com/Klint-AI/klint-mcp/main/assets/btn-vscode.png" alt="Install in VS Code" height="40"></picture></a>
 </p>
 
 <p align="center">
@@ -134,8 +134,8 @@ Find 10 creators like @barbellsunday: same niche, similar audience size, posting
 <p align="center">
   <a href="https://tryklint.ai/docs/use-cases?utm_source=github&utm_medium=readme&utm_campaign=klint-mcp">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Klint-AI/klint-mcp/readme-v3/assets/run-gymshark-dark.png">
-      <img src="https://raw.githubusercontent.com/Klint-AI/klint-mcp/readme-v3/assets/run-gymshark.png" alt="A real Klint run: 273 posts and 138 creators analyzed in 2 minutes 8 seconds, listing creators with paid partnerships or Gymshark discount codes" width="100%">
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Klint-AI/klint-mcp/main/assets/run-gymshark-dark.png">
+      <img src="https://raw.githubusercontent.com/Klint-AI/klint-mcp/main/assets/run-gymshark.png" alt="A real Klint run: 273 posts and 138 creators analyzed in 2 minutes 8 seconds, listing creators with paid partnerships or Gymshark discount codes" width="100%">
     </picture>
     </a>
 </p>
@@ -164,8 +164,8 @@ Which home workout posts on TikTok and Instagram did 2x their creator's usual vi
 <p align="center">
   <a href="https://tryklint.ai/docs/use-cases?utm_source=github&utm_medium=readme&utm_campaign=klint-mcp">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Klint-AI/klint-mcp/readme-v3/assets/run-workouts-dark.png">
-      <img src="https://raw.githubusercontent.com/Klint-AI/klint-mcp/readme-v3/assets/run-workouts.png" alt="A real Klint run: 857 posts and 209 creators read in 4 minutes 41 seconds to find home workout posts that doubled their usual views" width="100%">
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Klint-AI/klint-mcp/main/assets/run-workouts-dark.png">
+      <img src="https://raw.githubusercontent.com/Klint-AI/klint-mcp/main/assets/run-workouts.png" alt="A real Klint run: 857 posts and 209 creators read in 4 minutes 41 seconds to find home workout posts that doubled their usual views" width="100%">
     </picture>
     </a>
 </p>
@@ -214,7 +214,7 @@ More on the [use cases page](https://tryklint.ai/docs/use-cases?utm_source=githu
 
 ## Platform coverage
 
-| | <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Klint-AI/klint-mcp/readme-v3/assets/platforms/tiktok-dark.svg"><img src="https://raw.githubusercontent.com/Klint-AI/klint-mcp/readme-v3/assets/platforms/tiktok-light.svg" width="16" height="16" alt=""></picture><br>TikTok | <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Klint-AI/klint-mcp/readme-v3/assets/platforms/instagram-dark.svg"><img src="https://raw.githubusercontent.com/Klint-AI/klint-mcp/readme-v3/assets/platforms/instagram-light.svg" width="16" height="16" alt=""></picture><br>Instagram | <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Klint-AI/klint-mcp/readme-v3/assets/platforms/youtube-dark.svg"><img src="https://raw.githubusercontent.com/Klint-AI/klint-mcp/readme-v3/assets/platforms/youtube-light.svg" width="16" height="16" alt=""></picture><br>YouTube | <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Klint-AI/klint-mcp/readme-v3/assets/platforms/x-dark.svg"><img src="https://raw.githubusercontent.com/Klint-AI/klint-mcp/readme-v3/assets/platforms/x-light.svg" width="16" height="16" alt=""></picture><br>X | <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Klint-AI/klint-mcp/readme-v3/assets/platforms/reddit-dark.svg"><img src="https://raw.githubusercontent.com/Klint-AI/klint-mcp/readme-v3/assets/platforms/reddit-light.svg" width="16" height="16" alt=""></picture><br>Reddit | <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Klint-AI/klint-mcp/readme-v3/assets/platforms/linkedin-dark.svg"><img src="https://raw.githubusercontent.com/Klint-AI/klint-mcp/readme-v3/assets/platforms/linkedin-light.svg" width="16" height="16" alt=""></picture><br>LinkedIn |
+| | <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Klint-AI/klint-mcp/main/assets/platforms/tiktok-dark.svg"><img src="https://raw.githubusercontent.com/Klint-AI/klint-mcp/main/assets/platforms/tiktok-light.svg" width="16" height="16" alt=""></picture><br>TikTok | <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Klint-AI/klint-mcp/main/assets/platforms/instagram-dark.svg"><img src="https://raw.githubusercontent.com/Klint-AI/klint-mcp/main/assets/platforms/instagram-light.svg" width="16" height="16" alt=""></picture><br>Instagram | <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Klint-AI/klint-mcp/main/assets/platforms/youtube-dark.svg"><img src="https://raw.githubusercontent.com/Klint-AI/klint-mcp/main/assets/platforms/youtube-light.svg" width="16" height="16" alt=""></picture><br>YouTube | <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Klint-AI/klint-mcp/main/assets/platforms/x-dark.svg"><img src="https://raw.githubusercontent.com/Klint-AI/klint-mcp/main/assets/platforms/x-light.svg" width="16" height="16" alt=""></picture><br>X | <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Klint-AI/klint-mcp/main/assets/platforms/reddit-dark.svg"><img src="https://raw.githubusercontent.com/Klint-AI/klint-mcp/main/assets/platforms/reddit-light.svg" width="16" height="16" alt=""></picture><br>Reddit | <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Klint-AI/klint-mcp/main/assets/platforms/linkedin-dark.svg"><img src="https://raw.githubusercontent.com/Klint-AI/klint-mcp/main/assets/platforms/linkedin-light.svg" width="16" height="16" alt=""></picture><br>LinkedIn |
 |---|:---:|:---:|:---:|:---:|:---:|:---:|
 | **Read any post** | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | **Transcripts** | ✓ | ✓ | ✓ | ✓ | – | ✓ |
@@ -231,10 +231,10 @@ More on the [use cases page](https://tryklint.ai/docs/use-cases?utm_source=githu
 
 <p align="center">
   <picture>
-    <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Klint-AI/klint-mcp/readme-v3/assets/pipeline-mobile-dark.png">
-    <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Klint-AI/klint-mcp/readme-v3/assets/pipeline-mobile.png">
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Klint-AI/klint-mcp/readme-v3/assets/pipeline-dark.png">
-    <img src="https://raw.githubusercontent.com/Klint-AI/klint-mcp/readme-v3/assets/pipeline.png" alt="Klint's pipeline: capture new posts in real time, analyze every frame and spoken word, enrich each post with its hook, proof and offer, and index every post and account for your agent." width="100%">
+    <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Klint-AI/klint-mcp/main/assets/pipeline-mobile-dark.png">
+    <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Klint-AI/klint-mcp/main/assets/pipeline-mobile.png">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Klint-AI/klint-mcp/main/assets/pipeline-dark.png">
+    <img src="https://raw.githubusercontent.com/Klint-AI/klint-mcp/main/assets/pipeline.png" alt="Klint's pipeline: capture new posts in real time, analyze every frame and spoken word, enrich each post with its hook, proof and offer, and index every post and account for your agent." width="100%">
   </picture>
 </p>
 
@@ -331,7 +331,7 @@ Your agent reaches that index two ways:
 
 Start with **3,000 free credits**, no card needed. Paid plans start at $39 a month.
 
-<a href="https://tryklint.ai/pricing?utm_source=github&utm_medium=readme&utm_campaign=klint-mcp"><img src="https://raw.githubusercontent.com/Klint-AI/klint-mcp/readme-v3/assets/btn-start-free.png" alt="Start free" height="40"></a>
+<a href="https://tryklint.ai/pricing?utm_source=github&utm_medium=readme&utm_campaign=klint-mcp"><img src="https://raw.githubusercontent.com/Klint-AI/klint-mcp/main/assets/btn-start-free.png" alt="Start free" height="40"></a>
 
 ## Support
 
@@ -348,17 +348,17 @@ The documentation and metadata in this repository are [MIT licensed](https://git
 <p align="center">
   <a href="https://tryklint.ai/?utm_source=github&utm_medium=readme&utm_campaign=klint-mcp">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Klint-AI/klint-mcp/readme-v3/assets/klint-logo-white.svg">
-      <img src="https://raw.githubusercontent.com/Klint-AI/klint-mcp/readme-v3/assets/klint-logo.svg" alt="Klint" width="88">
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Klint-AI/klint-mcp/main/assets/klint-logo-white.svg">
+      <img src="https://raw.githubusercontent.com/Klint-AI/klint-mcp/main/assets/klint-logo.svg" alt="Klint" width="88">
     </picture>
   </a>
 </p>
 
 <p align="center">
-  <a href="https://tryklint.ai/?utm_source=github&utm_medium=readme&utm_campaign=klint-mcp"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Klint-AI/klint-mcp/readme-v3/assets/social/web-dark.svg"><img src="https://raw.githubusercontent.com/Klint-AI/klint-mcp/readme-v3/assets/social/web-light.svg" width="36" height="36" alt="Website"></picture></a>&nbsp;
-  <a href="https://x.com/klint_ai"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Klint-AI/klint-mcp/readme-v3/assets/social/x-dark.svg"><img src="https://raw.githubusercontent.com/Klint-AI/klint-mcp/readme-v3/assets/social/x-light.svg" width="36" height="36" alt="Klint on X"></picture></a>&nbsp;
-  <a href="https://www.linkedin.com/company/klint-ai/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Klint-AI/klint-mcp/readme-v3/assets/social/linkedin-dark.svg"><img src="https://raw.githubusercontent.com/Klint-AI/klint-mcp/readme-v3/assets/social/linkedin-light.svg" width="36" height="36" alt="Klint on LinkedIn"></picture></a>&nbsp;
-  <a href="mailto:hello@tryklint.ai"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Klint-AI/klint-mcp/readme-v3/assets/social/mail-dark.svg"><img src="https://raw.githubusercontent.com/Klint-AI/klint-mcp/readme-v3/assets/social/mail-light.svg" width="36" height="36" alt="Email Klint"></picture></a>
+  <a href="https://tryklint.ai/?utm_source=github&utm_medium=readme&utm_campaign=klint-mcp"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Klint-AI/klint-mcp/main/assets/social/web-dark.svg"><img src="https://raw.githubusercontent.com/Klint-AI/klint-mcp/main/assets/social/web-light.svg" width="36" height="36" alt="Website"></picture></a>&nbsp;
+  <a href="https://x.com/klint_ai"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Klint-AI/klint-mcp/main/assets/social/x-dark.svg"><img src="https://raw.githubusercontent.com/Klint-AI/klint-mcp/main/assets/social/x-light.svg" width="36" height="36" alt="Klint on X"></picture></a>&nbsp;
+  <a href="https://www.linkedin.com/company/klint-ai/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Klint-AI/klint-mcp/main/assets/social/linkedin-dark.svg"><img src="https://raw.githubusercontent.com/Klint-AI/klint-mcp/main/assets/social/linkedin-light.svg" width="36" height="36" alt="Klint on LinkedIn"></picture></a>&nbsp;
+  <a href="mailto:hello@tryklint.ai"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Klint-AI/klint-mcp/main/assets/social/mail-dark.svg"><img src="https://raw.githubusercontent.com/Klint-AI/klint-mcp/main/assets/social/mail-light.svg" width="36" height="36" alt="Email Klint"></picture></a>
 </p>
 
 <p align="center">
