@@ -4,7 +4,7 @@ Klint is a hosted MCP server at `https://mcp.tryklint.ai/mcp`. This repository h
 
 ## Reporting a vulnerability
 
-Email **hello@tryklint.ai** with the subject line `Security`. Please don't open a public issue.
+Email **security@tryklint.ai**. Please don't open a public issue.
 
 Include what you found, how to reproduce it, and the impact you expect. We'll confirm we received it within two business days and keep you updated until it's fixed.
 
