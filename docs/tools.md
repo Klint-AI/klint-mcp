@@ -22,11 +22,11 @@ Every tool is annotated for clients that show them: data tools are `readOnlyHint
 
 ### `klint_get_post`
 
-**Get social post.** Read one public post from TikTok, Instagram, YouTube, X, Reddit or LinkedIn by its full URL. Returns normalized text, author and metrics. LinkedIn posts include up to about 10 public preview comments. Reddit posts include the first page of comments.
+**Get social post.** Read one public post from TikTok, Instagram, YouTube, X, Reddit or LinkedIn by its full URL. Returns normalized text, author and metrics. X posts that publish or wrap an X Article also include the full article Markdown and extracted links in `record.article`. LinkedIn posts include up to about 10 public preview comments. Reddit posts include the first page of comments.
 
 | Parameter | Type | Required | Description |
 |---|---|---|---|
-| `url` | string | ✓ | Full HTTPS post URL. LinkedIn: `/posts/`, `/feed/update/urn:li:*` or `/pulse/`. Keep the title slug in Reddit URLs. |
+| `url` | string | ✓ | Full HTTPS post URL. X: `/status/` or `/{handle}/article/` (pass the sharing post URL, not `/i/article/`). LinkedIn: `/posts/`, `/feed/update/urn:li:*` or `/pulse/`. Keep the title slug in Reddit URLs. |
 
 ### `klint_get_transcript`
 
@@ -144,11 +144,12 @@ On Reddit and LinkedIn, `klint_get_post` already returns the post and its commen
 
 ### `klint_search_x_posts`
 
-**Search X posts** with keywords and X operators, such as `"exact phrase"`, `from:handle`, `min_faves:20`, `lang:en` and `-filter:retweets`.
+**Search X posts** (or X Articles, videos or images) with keywords and X operators, such as `"exact phrase"`, `from:handle`, `min_faves:20`, `lang:en` and `-filter:retweets`.
 
 | Parameter | Type | Required | Description |
 |---|---|---|---|
 | `query` | string | ✓ | Keywords and operators, without `?`. |
+| `format` | `all` · `posts` · `articles` · `videos` · `images` | | Default `all`. Use `posts` for standard short-form posts excluding X Articles, or `articles` for X Articles only. |
 | `sort` | `top` · `latest` | | Default `top`. |
 | `recency` | `hour` · `day` · `week` · `month` · `year` | | Don't combine with dates. |
 | `publishedAfter` | `YYYY-MM-DD` | | Inclusive, UTC. |

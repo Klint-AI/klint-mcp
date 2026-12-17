@@ -257,7 +257,7 @@ Your agent reaches that index two ways:
 
 | Tool | What it does |
 |---|---|
-| [`klint_get_post`](https://github.com/Klint-AI/klint-mcp/blob/main/docs/tools.md#klint_get_post) | Read one post from any supported platform, with text, author and metrics |
+| [`klint_get_post`](https://github.com/Klint-AI/klint-mcp/blob/main/docs/tools.md#klint_get_post) | Read one post (including X Articles and LinkedIn Pulse articles) from any supported platform, with text, author and metrics |
 | [`klint_get_transcript`](https://github.com/Klint-AI/klint-mcp/blob/main/docs/tools.md#klint_get_transcript) | Transcript or subtitles of a TikTok, YouTube, Instagram, X or LinkedIn video |
 | [`klint_get_comments`](https://github.com/Klint-AI/klint-mcp/blob/main/docs/tools.md#klint_get_comments) | Public comments on a Reddit, X, Instagram or LinkedIn post |
 | [`klint_get_account`](https://github.com/Klint-AI/klint-mcp/blob/main/docs/tools.md#klint_get_account) | One profile on TikTok, Instagram, YouTube, X or LinkedIn |
@@ -277,7 +277,7 @@ Your agent reaches that index two ways:
 | [`klint_get_instagram_popular_reels`](https://github.com/Klint-AI/klint-mcp/blob/main/docs/tools.md#klint_get_instagram_popular_reels) | Top Reels for an Instagram topic |
 | [`klint_search_youtube`](https://github.com/Klint-AI/klint-mcp/blob/main/docs/tools.md#klint_search_youtube) | YouTube videos or Shorts by keyword |
 | [`klint_search_youtube_channels`](https://github.com/Klint-AI/klint-mcp/blob/main/docs/tools.md#klint_search_youtube_channels) | YouTube channels by name, niche or description |
-| [`klint_search_x_posts`](https://github.com/Klint-AI/klint-mcp/blob/main/docs/tools.md#klint_search_x_posts) | X posts with full X search operators |
+| [`klint_search_x_posts`](https://github.com/Klint-AI/klint-mcp/blob/main/docs/tools.md#klint_search_x_posts) | X posts, X Articles, videos or images with full X search operators |
 | [`klint_search_x_accounts`](https://github.com/Klint-AI/klint-mcp/blob/main/docs/tools.md#klint_search_x_accounts) | X accounts by name or handle |
 | [`klint_search_reddit_posts`](https://github.com/Klint-AI/klint-mcp/blob/main/docs/tools.md#klint_search_reddit_posts) | Reddit posts site-wide or in one community |
 | [`klint_social_web_search`](https://github.com/Klint-AI/klint-mcp/blob/main/docs/tools.md#klint_social_web_search) | Posts, profiles and creator context across the social web, including LinkedIn |
