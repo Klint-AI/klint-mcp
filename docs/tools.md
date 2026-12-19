@@ -22,7 +22,7 @@ Every tool is annotated for clients that show them: data tools are `readOnlyHint
 
 ### `klint_get_post`
 
-**Get social post.** Read one public post from TikTok, Instagram, YouTube, X, Reddit or LinkedIn by its full URL. Returns normalized text, author and metrics. X posts that publish or wrap an X Article also include the full article Markdown and extracted links in `record.article`. LinkedIn posts include up to about 10 public preview comments. Reddit posts include the first page of comments.
+**Get social post.** Read one public post from TikTok, Instagram, YouTube, X, Reddit or LinkedIn by its full URL. Returns normalized text, author and metrics. For Instagram, single-post lookups do not expose public view counts (`stats.views` is `null`; use `klint_list_account_posts` for Reel views). X posts that publish or wrap an X Article also include the full article Markdown and extracted links in `record.article`. LinkedIn posts include up to about 10 public preview comments. Reddit posts include the first page of comments.
 
 | Parameter | Type | Required | Description |
 |---|---|---|---|
@@ -70,7 +70,7 @@ On Reddit and LinkedIn, `klint_get_post` already returns the post and its commen
 
 ### `klint_list_account_posts`
 
-**List account posts.** List recent public posts from one account on TikTok, Instagram, YouTube, X or LinkedIn. LinkedIn company pages paginate up to about 70 posts. LinkedIn person profiles return recent posts without pagination.
+**List account posts.** List recent public posts from one account on TikTok, Instagram, YouTube, X or LinkedIn. Instagram pages return up to 12 enriched posts with dates, likes, comments, duration and Reel views in `stats.views`. LinkedIn company pages paginate up to about 70 posts. LinkedIn person profiles return recent posts without pagination.
 
 | Parameter | Type | Required | Description |
 |---|---|---|---|
@@ -118,11 +118,11 @@ On Reddit and LinkedIn, `klint_get_post` already returns the post and its commen
 
 ### `klint_get_instagram_popular_reels`
 
-**Get Instagram popular Reels.** Up to 12 top posts and Reels from an Instagram topic page. Single-word topics work best.
+**Get Instagram popular Reels.** Up to 12 top posts and Reels from an Instagram topic page, enriched with dates, likes, comments, duration and views in `stats.views`. Plain 1–3 word topics work best and are normalized to lowercase. Only some topics have a page; when unavailable (`no_popular_page`), `relatedTopics` may suggest adjacent topics to try.
 
 | Parameter | Type | Required | Description |
 |---|---|---|---|
-| `topic` | string | ✓ | A short topic keyword, such as `espresso` or `pilates`. |
+| `topic` | string | ✓ | Instagram topic keyword (normalized to lowercase), such as `workout`, `espresso` or `running tips`. |
 
 ### `klint_search_youtube`
 
