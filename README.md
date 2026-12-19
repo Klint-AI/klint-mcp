@@ -274,7 +274,7 @@ Your agent reaches that index two ways:
 | [`klint_search_tiktok_posts`](https://github.com/Klint-AI/klint-mcp/blob/main/docs/tools.md#klint_search_tiktok_posts) | TikTok posts by keyword, sorted by relevance, likes or date |
 | [`klint_search_tiktok_accounts`](https://github.com/Klint-AI/klint-mcp/blob/main/docs/tools.md#klint_search_tiktok_accounts) | TikTok accounts by name, with follower bounds |
 | [`klint_search_instagram_accounts`](https://github.com/Klint-AI/klint-mcp/blob/main/docs/tools.md#klint_search_instagram_accounts) | Instagram accounts by name or handle |
-| [`klint_get_instagram_popular_reels`](https://github.com/Klint-AI/klint-mcp/blob/main/docs/tools.md#klint_get_instagram_popular_reels) | Top Reels for an Instagram topic |
+| [`klint_get_instagram_popular_reels`](https://github.com/Klint-AI/klint-mcp/blob/main/docs/tools.md#klint_get_instagram_popular_reels) | Top Reels and related topics for an Instagram topic |
 | [`klint_search_youtube`](https://github.com/Klint-AI/klint-mcp/blob/main/docs/tools.md#klint_search_youtube) | YouTube videos or Shorts by keyword |
 | [`klint_search_youtube_channels`](https://github.com/Klint-AI/klint-mcp/blob/main/docs/tools.md#klint_search_youtube_channels) | YouTube channels by name, niche or description |
 | [`klint_search_x_posts`](https://github.com/Klint-AI/klint-mcp/blob/main/docs/tools.md#klint_search_x_posts) | X posts, X Articles, videos or images with full X search operators |
