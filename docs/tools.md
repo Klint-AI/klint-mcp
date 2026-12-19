@@ -152,8 +152,9 @@ On Reddit and LinkedIn, `klint_get_post` already returns the post and its commen
 | `format` | `all` · `posts` · `articles` · `videos` · `images` | | Default `all`. Use `posts` for standard short-form posts excluding X Articles, or `articles` for X Articles only. |
 | `sort` | `top` · `latest` | | Default `top`. |
 | `recency` | `hour` · `day` · `week` · `month` · `year` | | Don't combine with dates. |
-| `publishedAfter` | `YYYY-MM-DD` | | Inclusive, UTC. |
-| `publishedBefore` | `YYYY-MM-DD` | | Inclusive, UTC. |
+| `publishedAfter` | `YYYY-MM-DD` or ISO-8601 | | Inclusive start, UTC. |
+| `publishedBefore` | `YYYY-MM-DD` or ISO-8601 | | Inclusive day (`YYYY-MM-DD`) or exact cutoff timestamp, UTC. |
+| `detail` | `summary` · `full` | | Default `summary` (compact records with author bio and followers). Use `full` for full author profiles and embedded quoted/reposted posts. |
 | `cursor` | string | | `nextCursor` from a previous call. |
 
 ### `klint_search_x_accounts`
