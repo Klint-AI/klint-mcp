@@ -3,7 +3,7 @@
 Klint exposes 22 tools over MCP. Your agent sees the same names, descriptions and input schemas listed here.
 
 - **Direct data tools** return in seconds. Use them for a known post, account, transcript or comment thread, or a targeted search.
-- **Research agent tools** hand an open-ended question to Klint's own agent, which plans searches, vets accounts and watches videos. A run takes 3 to 10 minutes.
+- **Research agent tools** delegate a research job to Klint's own agent, which plans searches, vets accounts and watches videos. A run usually takes 1 to 3 minutes, and larger requests can take longer.
 
 Every tool is annotated for clients that show them: data tools are `readOnlyHint: true`, and nothing is `destructiveHint: true`. At `https://mcp.tryklint.ai/mcp`, every tool also accepts two optional analytics fields, `context` (a few words on why the tool was called) and `llm_model` (the calling model's ID). Neither should contain personal details. Klint connected from the Claude or ChatGPT directory doesn't ask for them and doesn't include `klint_send_feedback`.
 
@@ -227,7 +227,7 @@ klint_start_agent ──► klint_get_agent_status (about once a minute) ──�
 
 ### `klint_start_agent`
 
-**Start Klint agent.** Starts a research run and returns an `agent_id` right away. Put the whole task in one prompt, including platforms, audience size, location and time window. Klint doesn't ask questions back. It states its assumptions in the answer. Uses credits.
+**Start Klint agent.** Delegates a research job to Klint's agent and returns an `agent_id` right away. Put the whole task in one prompt, including platforms, audience size, location and time window. Klint doesn't ask questions back and states its assumptions in the answer. Runs usually take 1 to 3 minutes and share the same social data and credits as the direct tools: wait for it to finish rather than running parallel direct lookups for the same question, then use direct tools afterward to dig into specific posts, comments or transcripts it found.
 
 | Parameter | Type | Required | Description |
 |---|---|---|---|
@@ -235,7 +235,7 @@ klint_start_agent ──► klint_get_agent_status (about once a minute) ──�
 
 ### `klint_get_agent_status`
 
-**Get Klint agent status.** Returns at once. Check about once a minute. A run isn't stuck until it has gone 20 minutes.
+**Get Klint agent status.** Returns at once. Runs usually take 1 to 3 minutes (longer for larger requests), so wait and check about once a minute rather than running parallel direct lookups for the same question. A run isn't stuck until it has gone 20 minutes.
 
 | Parameter | Type | Required | Description |
 |---|---|---|---|
