@@ -103,7 +103,7 @@ then start the sign-in flow so I can authenticate.
 </details>
 
 > [!TIP]
-> Research questions take 3 to 10 minutes. Klint reads and watches the real posts instead of summarizing cached captions.
+> Research questions usually take 1 to 3 minutes (longer for larger requests). Klint reads and watches the real posts instead of summarizing cached captions.
 
 ## What you can ask
 
@@ -242,7 +242,7 @@ Your agent reaches that index two ways:
 
 | | Direct tools | Research agent |
 |---|---|---|
-| **Speed** | Seconds | 3 to 10 minutes |
+| **Speed** | Seconds | Usually 1 to 3 minutes |
 | **Use it for** | A known post, profile, transcript or thread, or one targeted search | Open questions that need many searches, vetted creators and watched videos |
 | **You get** | Structured data | A cited answer, with links and stats for every post and account |
 | **Example** | *Get the transcript of this Reel.* | *Who is Gymshark working with right now?* |
