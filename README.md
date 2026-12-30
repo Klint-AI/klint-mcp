@@ -21,7 +21,7 @@
 </p>
 
 <p align="center">
-  <sub>Hosted at <code>https://mcp.tryklint.ai/mcp</code> &nbsp;·&nbsp; Sign in with OAuth, no API key &nbsp;·&nbsp; 3,000 free credits, no card</sub>
+  <sub>Hosted at <code>https://mcp.tryklint.ai/mcp</code> &nbsp;·&nbsp; Sign in with OAuth, no API key &nbsp;·&nbsp; 1,500 free credits, no card</sub>
 </p>
 
 <p align="center">
@@ -329,7 +329,7 @@ Your agent reaches that index two ways:
 
 ## Pricing
 
-Start with **3,000 free credits**, no card needed. Paid plans start at $39 a month.
+Start with **1,500 free credits**, no card needed. Paid plans start at $39 a month.
 
 <a href="https://tryklint.ai/pricing?utm_source=github&utm_medium=readme&utm_campaign=klint-mcp"><img src="https://raw.githubusercontent.com/Klint-AI/klint-mcp/main/assets/btn-start-free.png" alt="Start free" height="40"></a>
 
