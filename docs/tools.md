@@ -30,7 +30,7 @@ Every tool is annotated for clients that show them: data tools are `readOnlyHint
 
 ### `klint_get_transcript`
 
-**Get video transcript.** Read the spoken transcript or subtitles of one public TikTok, YouTube, Instagram, X or LinkedIn video. Uses captions where available and speech-to-text otherwise (Instagram, X, and TikTok without captions). Speech-to-text can take up to 50 seconds and works on videos up to 2 minutes.
+**Get video transcript.** Read the spoken transcript or subtitles of one public TikTok, YouTube, Instagram, X or LinkedIn video. YouTube and LinkedIn read native captions and work on videos of any length (LinkedIn Pulse articles aren't supported). TikTok reads captions first and falls back to speech-to-text if captions are absent and time allows; Instagram and X use speech-to-text. Only speech-to-text (Instagram, X, and captionless TikTok) can take up to 50 seconds and refuses videos over 2 minutes. Transcripts are budgeted at 150,000 characters.
 
 | Parameter | Type | Required | Description |
 |---|---|---|---|
@@ -131,7 +131,7 @@ On Reddit and LinkedIn, `klint_get_post` already returns the post and its commen
 | Parameter | Type | Required | Description |
 |---|---|---|---|
 | `query` | string | ✓ | Keywords. |
-| `format` | `video` · `short` | | Default `video`. |
+| `format` | `videos` · `shorts` | | Default `videos`. |
 
 ### `klint_search_youtube_channels`
 
