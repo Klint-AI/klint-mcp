@@ -92,7 +92,7 @@ On Reddit and LinkedIn, `klint_get_post` already returns the post and its commen
 |---|---|---|---|
 | `query` | string | ✓ | Keywords to match captions and hashtags. |
 | `sort` | `relevance` · `likes` · `latest` | | Default `relevance`. |
-| `period` | `allTime` · `yesterday` · `thisWeek` · `thisMonth` · `lastThreeMonths` · `lastSixMonths` | | Default `allTime`. |
+| `period` | `allTime` · `past24Hours` · `past7Days` · `past30Days` · `past90Days` · `past180Days` | | Default `allTime`. |
 | `region` | `US` · `GB` · `CA` · `AU` · `DE` · `FR` | | Search market. |
 | `limit` | integer 1–50 | | Default 10. |
 
